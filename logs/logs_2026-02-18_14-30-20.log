@@ -1,0 +1,185 @@
+2026-02-18 14:30:44 | INFO | scrolled to footer
+2026-02-18 14:30:44 | INFO | verified Brand Assets
+2026-02-18 14:30:44 | INFO | No of Brand Links: 7
+2026-02-18 14:30:49 | INFO | ['https://avoncycles.com/category/mtb-single-speed-cycles.html', 'https://avoncycles.com/category/geared-cycles.html', 'https://avoncycles.com/category/ladies-cycles.html', 'https://avoncycles.com/category/kids-cycles.html', 'https://avoncycles.com/category/electric-cycles.html', 'https://avoncycles.com/category/fat-bike.html', 'https://avoncycles.com/category/roadsters-cycles.html']
+2026-02-18 14:30:59 | INFO | verified https://avoncycles.com/category/mtb-single-speed-cycles.html
+2026-02-18 14:31:01 | INFO | verified https://avoncycles.com/category/geared-cycles.html
+2026-02-18 14:31:03 | INFO | verified https://avoncycles.com/category/ladies-cycles.html
+2026-02-18 14:31:06 | INFO | verified https://avoncycles.com/category/kids-cycles.html
+2026-02-18 14:31:08 | INFO | verified https://avoncycles.com/category/electric-cycles.html
+2026-02-18 14:31:10 | INFO | verified https://avoncycles.com/category/fat-bike.html
+2026-02-18 14:31:12 | INFO | verified https://avoncycles.com/category/roadsters-cycles.html
+2026-02-18 14:31:22 | INFO | scrolled to footer
+2026-02-18 14:31:22 | INFO | scrolled to footer
+2026-02-18 14:31:24 | INFO | clicked on avon cycle link
+2026-02-18 14:31:26 | INFO | clicked price ascending sort option
+2026-02-18 14:31:29 | INFO | clicked buy now for first product
+2026-02-18 14:31:29 | INFO | verified Select Address
+2026-02-18 14:31:38 | INFO | scrolled to footer
+2026-02-18 14:31:40 | INFO | clicked cyclux brand link
+2026-02-18 14:31:40 | INFO | clicked avon fitness machines
+2026-02-18 14:32:02 | INFO | hovered on domestic gym and cardio line
+2026-02-18 14:32:06 | INFO | clicked on treadmill
+2026-02-18 14:32:06 | INFO | verified treadmill heading
+2026-02-18 14:33:26 | INFO | scrolled to footer
+2026-02-18 14:33:29 | INFO | clicked cyclux brand link
+2026-02-18 14:33:30 | INFO | clicked avon fitness machines
+2026-02-18 14:33:50 | INFO | hovered on domestic gym and cardio line
+2026-02-18 14:33:55 | INFO | clicked on treadmill
+2026-02-18 14:33:55 | INFO | verified treadmill heading
+2026-02-18 14:33:55 | INFO | verified https://avonfitnessmachines.com/
+2026-02-18 14:34:30 | INFO | scrolled to footer
+2026-02-18 14:34:30 | INFO | clicked on e-world of avon link
+2026-02-18 14:34:36 | INFO | verified e-world page url
+2026-02-18 14:34:49 | INFO | scrolled to footer
+2026-02-18 14:34:51 | INFO | clicked roadster cycle link
+2026-02-18 14:34:52 | INFO | applied price filter
+2026-02-18 14:34:56 | INFO | clicked first product on roadster section
+2026-02-18 14:34:56 | INFO | verified first product heading
+2026-02-18 14:35:07 | INFO | scrolled to footer
+2026-02-18 14:35:09 | INFO | clicked mtb geared
+2026-02-18 14:35:10 | INFO | scrolled to footer
+2026-02-18 14:35:19 | INFO | clicked blogs
+2026-02-18 14:35:19 | INFO | verified Blogs
+2026-02-18 14:35:29 | INFO | scrolled to footer
+2026-02-18 14:35:32 | INFO | clicked cyclelec link
+2026-02-18 14:35:32 | INFO | verified Cyclelec
+2026-02-18 14:35:32 | INFO | scrolled to footer
+2026-02-18 14:35:32 | INFO | scrolled to footer
+2026-02-18 14:35:33 | ERROR | Error while clicking on avon cycles link
+2026-02-18 14:35:35 | ERROR | Error occurred while selecting size on avon page: Click action failed on ('css selector', 'img[alt="Size-icon"]'): Message: element click intercepted: Element <img class="img-fluid" src="https://avoncycles.com/img/icon/listing/frame-size.svg" alt="Size-icon"> is not clickable at point (104, 8). Other element would receive the click: <a class="navbar-brand" href="https://avoncycles.com">...</a>
+  (Session info: chrome=145.0.7632.76); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff632a24455
+	0x7ff632a244b0
+	0x7ff6327bd49d
+	0x7ff632820845
+	0x7ff63281df5a
+	0x7ff63281ade5
+	0x7ff632819c97
+	0x7ff63280b1c6
+	0x7ff6328417ca
+	0x7ff63280aa46
+	0x7ff632865728
+	0x7ff632808e38
+	0x7ff632809d23
+	0x7ff632cf3b60
+	0x7ff632cee3e8
+	0x7ff632d0e75a
+	0x7ff632a40805
+	0x7ff632a497ac
+	0x7ff632a2d7b4
+	0x7ff632a2d966
+	0x7ff632a13477
+	0x7ff970bbe8d7
+	0x7ff97170c40c
+
+2026-02-18 14:35:45 | ERROR | Error occurred while verifying 46t product cycle title: Message: no such element: Unable to locate element: {"method":"css selector","selector":"div[class="product-name-rating d-flex flex-wrap justify-content-between align-items-center hasLabel"]"}
+  (Session info: chrome=145.0.7632.76); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff632a24455
+	0x7ff632a244b0
+	0x7ff6327bd49d
+	0x7ff6328182fe
+	0x7ff63281860c
+	0x7ff632868b67
+	0x7ff632865728
+	0x7ff632808e38
+	0x7ff632809d23
+	0x7ff632cf3b60
+	0x7ff632cee3e8
+	0x7ff632d0e75a
+	0x7ff632a40805
+	0x7ff632a497ac
+	0x7ff632a2d7b4
+	0x7ff632a2d966
+	0x7ff632a13477
+	0x7ff970bbe8d7
+	0x7ff97170c40c
+
+2026-02-18 14:35:56 | INFO | scrolled to footer
+2026-02-18 14:35:58 | INFO | clicked kids cycles link
+2026-02-18 14:36:00 | INFO | clicked international button
+2026-02-18 14:36:00 | INFO | verified https://avoncycles.com/international-business
+2026-02-18 14:36:12 | INFO | scrolled to footer
+2026-02-18 14:36:14 | INFO | clicked fat bikes
+2026-02-18 14:36:15 | INFO | clicked colour filter option
+2026-02-18 14:36:15 | INFO | verified https://avoncycles.com/category/fat-bike.html
+2026-02-18 14:36:26 | INFO | scrolled to footer
+2026-02-18 14:36:28 | INFO | clicked kids cycles
+2026-02-18 14:36:30 | INFO | applied sort options
+2026-02-18 14:36:30 | INFO | verified https://avoncycles.com/category/kids-cycles.html?filter_sort=price_asc
+2026-02-18 14:36:44 | INFO | scrolled to footer
+2026-02-18 14:36:44 | INFO | clicked e-world link
+2026-02-18 14:36:51 | INFO | clicked store locator
+2026-02-18 14:36:52 | INFO | selected state
+2026-02-18 14:36:52 | INFO | selected city
+2026-02-18 14:36:52 | INFO | pincode: 500321.0
+2026-02-18 14:36:54 | INFO | clicked search button
+2026-02-18 14:36:54 | INFO | verified store locator url https://www.eworldofavon.com/pages/locations?state=Telangana&city=Mandi&code=500321.0
+2026-02-18 14:37:05 | INFO | scrolled to footer
+2026-02-18 14:37:07 | INFO | clicked on ladies cycles link
+2026-02-18 14:37:09 | INFO | clicked avon logo in the nav bar
+2026-02-18 14:37:09 | INFO | verified home page url
+2026-02-18 14:37:24 | INFO | scrolled to footer
+2026-02-18 14:38:10 | INFO | clicked mtb geared
+2026-02-18 14:38:13 | INFO | clicked first product in mtb geared cycles
+2026-02-18 14:38:13 | INFO | cycle30
+2026-02-18 14:38:34 | ERROR | Error occurred while entering coupon value: Click action failed on ('css selector', "input[id='coupon-value']"): Element ('css selector', "input[id='coupon-value']") not found or not visible within timeout: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff632a24455
+	0x7ff632a244b0
+	0x7ff6327bd49d
+	0x7ff6328182fe
+	0x7ff63281860c
+	0x7ff632868b67
+	0x7ff632865728
+	0x7ff632808e38
+	0x7ff632809d23
+	0x7ff632cf3b60
+	0x7ff632cee3e8
+	0x7ff632d0e75a
+	0x7ff632a40805
+	0x7ff632a497ac
+	0x7ff632a2d7b4
+	0x7ff632a2d966
+	0x7ff632a13477
+	0x7ff970bbe8d7
+	0x7ff97170c40c
+
+2026-02-18 14:38:40 | INFO | clicked apply buton
+2026-02-18 14:38:40 | ERROR | Error occurred while verifying coupon error message: Validation failed: 'Coupon Empty' not found in 'ode'
+2026-02-18 14:38:52 | INFO | scrolled to footer
+2026-02-18 14:38:55 | INFO | clicked fat bike link
+2026-02-18 14:38:56 | INFO | click on accessories
+2026-02-18 14:38:57 | INFO | clicked price filter
+2026-02-18 14:39:02 | INFO | clicked buy now
+2026-02-18 14:39:02 | INFO | verified stock status: STOCK STATUS :
+2026-02-18 14:39:12 | INFO | scrolled to footer
+2026-02-18 14:39:14 | INFO | click on electric cycle link
+2026-02-18 14:39:14 | INFO | clicked height filter
+2026-02-18 14:39:15 | INFO | clicked size filter menu
+2026-02-18 14:39:15 | INFO | clicked on first product in electric page
+2026-02-18 14:39:15 | INFO | verified first product url https://avoncycles.com/product/cyclelec-connect-gents-bike-26t.html
+2026-02-18 14:39:25 | INFO | scrolled to footer
+2026-02-18 14:39:26 | INFO | clicked cambio
+2026-02-18 14:44:26 | ERROR | Error while verifying cambio page url: Validation failed: 'about:blank' not found in 'https://cambiobikes.com/'
+2026-02-18 14:45:39 | INFO | scrolled to footer
+2026-02-18 14:45:39 | INFO | clicked e-world link
+2026-02-18 14:45:44 | INFO | scrolled to footer in e-world page
+2026-02-18 14:45:47 | INFO | clicked on avon zap dk
+2026-02-18 14:45:47 | INFO | verified Assertion Data
+2026-02-18 14:46:01 | INFO | scrolled to footer
+2026-02-18 14:46:01 | INFO | clicked e-world link
+2026-02-18 14:46:06 | INFO | scrolled to footer in e-world page
+2026-02-18 14:46:08 | INFO | clicked on E-Cargo
+2026-02-18 14:46:08 | INFO | verified https://www.eworldofavon.com/products/avon-e-cargo
+2026-02-18 14:46:20 | INFO | scrolled to footer
+2026-02-18 14:46:34 | INFO | clicked avon fitness machines
+2026-02-18 14:46:38 | INFO | clicked about us link
+2026-02-18 14:46:38 | INFO | scrolled to quick link
+2026-02-18 14:46:42 | INFO | clicked about us link
+2026-02-18 14:46:42 | INFO | verified About Us
